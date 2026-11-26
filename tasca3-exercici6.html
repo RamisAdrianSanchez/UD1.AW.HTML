@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Exercici 6</title>
+
+    <style>
+        table {
+            width: 650px;
+            border: 2px solid gray;
+            border-collapse: collapse;
+            margin: auto;
+        }
+
+        td {
+            border: 2px solid gray;
+            padding: 5px;
+            text-align: center;
+        }
+
+        .blau {
+            background-color: blue;
+            height: 110px;
+            width: 37%;
+        }
+
+        .groc {
+            background-color: yellow;
+            height: 110px;
+        }
+
+        .vermell {
+            background-color: red;
+            height: 30px;
+            text-align: left;
+        }
+
+        .gris {
+            background-color: gray;
+            height: 30px;
+            text-align: right;
+        }
+
+        .rosa {
+            background-color: deeppink;
+            height: 110px;
+            width: 30%;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .verd {
+            background-color: springgreen;
+            text-align: left;
+            vertical-align: bottom;
+        }
+
+        .lila {
+            background-color: #6200ee;
+            height: 55px;
+        }
+
+        .peu {
+            background-color: lightsteelblue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Menú</h1>
+
+    <ol>
+        <li><a href="#taulaA">Taula A. Estructura</a></li>
+        <li><a href="#taulaB">Taula B. Resultat</a></li>
+        <li><a href="#objecte">Objecte Insertat</a></li>
+    </ol>
+
+    <p id="taulaA">Taula A. Estructura</p>
+
+    <table>
+        <tr>
+            <td class="blau" rowspan="2">
+                Aquí va el contingut
+            </td>
+
+            <td class="vermell" colspan="2">
+                <b>Aquí provar alguns estils de lletres</b>
+            </td>
+        </tr>
+
+        <tr>
+            <td class="gris" colspan="2">
+                Aquí provar tots els tipus d'enllaços
+            </td>
+        </tr>
+
+        <tr>
+            <td class="groc" rowspan="2">
+                Inserirem un altre taula
+            </td>
+
+            <td class="rosa">
+                Exemple de llistes ordenades
+            </td>
+
+            <td class="verd">
+                Exemple de llistes desordenades
+            </td>
+        </tr>
+
+        <tr>
+            <td class="lila" colspan="2" id="objecte">
+                Inserirem una imatge
+            </td>
+        </tr>
+
+        <tr>
+            <td class="peu" colspan="3" id="taulaB">
+                <b>Aquí hi anirà el codi font</b>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
