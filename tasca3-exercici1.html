@@ -1,14 +1,26 @@
 <!DOCTYPE html>
-<html>
-<body>
-<meta charset="UTF-8">
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
     <title>Versions HTML, XHTML i CSS</title>
-
     <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        h2 {
+            background-color: lightblue;
+            padding: 8px;
+        }
+
         table {
-            border: 1.5px solid black;
-            border-collapse: collapse;
             width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
         }
 
         th, td {
@@ -18,78 +30,51 @@
         }
 
         th {
-            background-color: lightblue;
+            background-color: lightgray;
         }
     </style>
 </head>
-
 <body>
 
     <h1>Història de les versions HTML, XHTML i CSS</h1>
 
+    <h2>HTML</h2>
     <table>
         <tr>
             <th>Any</th>
-            <th>Especificacions</th>
-            <th>Any</th>
-            <th>Especificacions</th>
-            <th>Any</th>
-            <th>Especificacions</th>
+            <th>Especificació</th>
         </tr>
-
-        <tr>
-            <td>1991</td>
-            <td>HTML inicial</td>
-            <td>1996</td>
-            <td>CSS 1</td>
-            <td>2000</td>
-            <td>XHTML 1.0</td>
-        </tr>
-
-        <tr>
-            <td>1995</td>
-            <td>HTML 2.0</td>
-            <td>1998</td>
-            <td>CSS 2</td>
-            <td>2001</td>
-            <td>XHTML 1.1</td>
-        </tr>
-
-        <tr>
-            <td>1997</td>
-            <td>HTML 3.2</td>
-            <td>1999</td>
-            <td>HTML 4.01</td>
-            <td>2004</td>
-            <td>WHATWG</td>
-        </tr>
-
-        <tr>
-            <td>1997</td>
-            <td>HTML 4.0</td>
-            <td>2011</td>
-            <td>CSS 2.1</td>
-            <td>2014</td>
-            <td>HTML5</td>
-        </tr>
-
-        <tr>
-            <td>1999</td>
-            <td>XHTML 1.0 (publicació posterior el 2000)</td>
-            <td>2012</td>
-            <td>CSS3 (mòduls)</td>
-            <td>2017</td>
-            <td>HTML Living Standard</td>
-        </tr>
-
-        <tr>
-            <td>2001</td>
-            <td>XHTML 1.1</td>
-            <td>2015</td>
-            <td>CSS3</td>
-            <td>2016</td>
-            <td>HTML 5.1</td>
-        </tr>
+        <tr><td>1991</td><td>HTML inicial</td></tr>
+        <tr><td>1995</td><td>HTML 2.0</td></tr>
+        <tr><td>1997</td><td>HTML 3.2</td></tr>
+        <tr><td>1997</td><td>HTML 4.0</td></tr>
+        <tr><td>1999</td><td>HTML 4.01</td></tr>
+        <tr><td>2014</td><td>HTML5</td></tr>
+        <tr><td>2016</td><td>HTML 5.1</td></tr>
     </table>
+
+    <h2>XHTML</h2>
+    <table>
+        <tr>
+            <th>Any</th>
+            <th>Especificació</th>
+        </tr>
+        <tr><td>2000</td><td>XHTML 1.0</td></tr>
+        <tr><td>2001</td><td>XHTML 1.1</td></tr>
+        <tr><td>2009</td><td>XHTML 2.0 (projecte abandonat)</td></tr>
+    </table>
+
+    <h2>CSS</h2>
+    <table>
+        <tr>
+            <th>Any</th>
+            <th>Especificació</th>
+        </tr>
+        <tr><td>1996</td><td>CSS 1</td></tr>
+        <tr><td>1998</td><td>CSS 2</td></tr>
+        <tr><td>2011</td><td>CSS 2.1</td></tr>
+        <tr><td>2011</td><td>CSS3 (mòduls)</td></tr>
+    </table>
+
 </body>
 </html>

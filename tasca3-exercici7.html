@@ -1,15 +1,19 @@
 <!DOCTYPE html>
-<html>
+<html lang="ca">
 <head>
     <meta charset="UTF-8">
     <title>Exercici 7</title>
 
     <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
         table {
             width: 650px;
-            border: 2px solid gray;
-            border-collapse: collapse;
             margin: auto;
+            border-collapse: collapse;
+            table-layout: fixed;
         }
 
         td {
@@ -20,13 +24,14 @@
 
         .blau {
             background-color: blue;
-            height: 135px;
             width: 25%;
+            height: 135px;
         }
 
         .groc {
             background-color: yellow;
-            height: 95px;
+            height: 150px;
+            vertical-align: middle;
         }
 
         .vermell {
@@ -38,18 +43,18 @@
         .gris {
             background-color: gray;
             height: 30px;
-            text-align: right;
         }
 
         .rosa {
             background-color: deeppink;
-            text-align: left;
             vertical-align: top;
+            width: 25%;
         }
 
         .verd {
             background-color: springgreen;
-            text-align: left;
+            vertical-align: top;
+            width: 25%;
         }
 
         .lila {
@@ -61,23 +66,39 @@
             background-color: lightsteelblue;
         }
 
-        .taula-interior {
+        .interior {
             width: 90%;
             border-collapse: collapse;
             margin: auto;
         }
 
-        .taula-interior td {
+        .interior td {
             border: 1px solid black;
             padding: 2px;
         }
 
-        input, select {
-            width: 100px;
-        }
-
         .petit {
             font-size: 11px;
+        }
+
+        input, select {
+            width: 100px;
+            margin: 2px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        .formulario p {
+            margin: 5px;
+        }
+
+        img {
+            width: 110px;
+            height: 55px;
+            object-fit: contain;
         }
     </style>
 </head>
@@ -92,15 +113,17 @@
         <li><a href="#objecte">Objecte Insertat</a></li>
     </ol>
 
-    <p id="taulaB">Taula B. Resultat</p>
+    <p id="taulaB" style="text-align:center;">Taula B. Resultat</p>
 
     <table>
+
         <tr>
             <td class="blau" rowspan="2">
 
                 <b>Formulari</b>
 
-                <form>
+                <form class="formulario">
+
                     <p class="petit">
                         Nom:
                         <input type="text" name="nom">
@@ -119,13 +142,13 @@
 
                     <p class="petit">
                         Preferències:
-                        <input type="checkbox"> HTML
-                        <input type="checkbox"> CSS
+                        <input type="checkbox" name="html"> HTML
+                        <input type="checkbox" name="css"> CSS
                     </p>
 
                     <p class="petit">
                         Curs:
-                        <select>
+                        <select name="curs">
                             <option>1r SMX</option>
                             <option>2n SMX</option>
                         </select>
@@ -133,6 +156,7 @@
 
                     <input type="submit" value="Enviar">
                     <input type="reset" value="Borrar">
+
                 </form>
 
             </td>
@@ -163,12 +187,13 @@
         <tr>
             <td class="gris" colspan="2">
 
-                Aquí provar tots els tipus d'enllaços
+                <b>Aquí provar tots els tipus d'enllaços</b>
 
                 <p class="petit">
+                    <a href="#taulaA">Tornar al menú</a> |
+                    <a href="#taulaA">Tornar a la Taula A. Estructura</a> |
                     <a href="https://www.google.com" target="_blank">Google</a> |
-                    <a href="https://www.youtube.com" target="_blank">Youtube</a> |
-                    <a href="https://www.w3schools.com" target="_blank">W3Schools</a>
+                    <a href="https://www.youtube.com" target="_blank">Youtube</a>
                 </p>
 
             </td>
@@ -181,7 +206,8 @@
 
                 <p>Taula Prova</p>
 
-                <table class="taula-interior">
+                <table class="interior">
+
                     <tr>
                         <td>A</td>
                         <td>B</td>
@@ -202,6 +228,7 @@
                         <td>I</td>
                         <td></td>
                     </tr>
+
                 </table>
 
             </td>
@@ -239,13 +266,13 @@
                 <b>Imatge</b>
                 <br>
 
-                <img src="https://picsum.photos/150/65" alt="Imatge d'exemple" width="150" height="65">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="Logotip HTML5">
 
             </td>
         </tr>
 
         <tr>
-            <td class="peu" colspan="3">
+            <td class="peu" colspan="3" id="taulaA">
 
                 <b>Aquí hi anirà el codi font</b>
 
@@ -258,7 +285,8 @@
 
             </td>
         </tr>
+
     </table>
 
 </body>
-</html>
+</html>º
