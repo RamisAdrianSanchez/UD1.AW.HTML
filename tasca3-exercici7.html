@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ca">
+
 <head>
     <meta charset="UTF-8">
     <title>Exercici 7</title>
@@ -24,20 +25,13 @@
 
         .blau {
             background-color: blue;
-            width: 25%;
+            width: 30%;
             height: 135px;
-        }
-
-        .groc {
-            background-color: yellow;
-            height: 150px;
-            vertical-align: middle;
         }
 
         .vermell {
             background-color: red;
             height: 65px;
-            text-align: left;
         }
 
         .gris {
@@ -48,13 +42,16 @@
         .rosa {
             background-color: deeppink;
             vertical-align: top;
-            width: 25%;
         }
 
         .verd {
             background-color: springgreen;
             vertical-align: top;
-            width: 25%;
+        }
+
+        .groc {
+            background-color: yellow;
+            height: 150px;
         }
 
         .lila {
@@ -91,21 +88,28 @@
             width: auto;
         }
 
-        .formulario p {
-            margin: 5px;
-        }
-
         img {
             width: 110px;
             height: 55px;
             object-fit: contain;
         }
     </style>
+
+    <script>
+        function comprovar() {
+            if (document.form1.nom.value == "") {
+                alert("Falta el nom");
+                return false;
+            }
+            return true;
+        }
+    </script>
+
 </head>
 
 <body>
 
-    <h2>Menú</h2>
+    <h2 id="menu">Menú</h2>
 
     <ol>
         <li><a href="#taulaA">Taula A. Estructura</a></li>
@@ -113,25 +117,22 @@
         <li><a href="#objecte">Objecte Insertat</a></li>
     </ol>
 
-    <p id="taulaB" style="text-align:center;">Taula B. Resultat</p>
+    <p id="taulaB" style="text-align:center;">
+        Taula B. Resultat
+    </p>
 
     <table>
 
         <tr>
-            <td class="blau" rowspan="2">
+            <td class="blau" rowspan="3">
 
                 <b>Formulari</b>
 
-                <form class="formulario">
+                <form name="form1" onsubmit="return comprovar();">
 
                     <p class="petit">
                         Nom:
                         <input type="text" name="nom">
-                    </p>
-
-                    <p class="petit">
-                        Email:
-                        <input type="email" name="email">
                     </p>
 
                     <p class="petit">
@@ -149,8 +150,9 @@
                     <p class="petit">
                         Curs:
                         <select name="curs">
-                            <option>1r SMX</option>
-                            <option>2n SMX</option>
+                            <option>Entre 16 i 20</option>
+                            <option>Entre 21 i 30</option>
+                            <option>Més de 30</option>
                         </select>
                     </p>
 
@@ -169,7 +171,7 @@
                     <b>Negreta</b>
                     <i>Itàlica</i>
                     <u>Subratllada</u>
-                    <strong>Destacada</strong>
+                    <strong>Remarcada</strong>
                     <em>Èmfasi</em>
                     <small>Lletra petita</small>
                 </p>
@@ -190,11 +192,39 @@
                 <b>Aquí provar tots els tipus d'enllaços</b>
 
                 <p class="petit">
-                    <a href="#taulaA">Tornar al menú</a> |
+                    <a href="#menu">Tornar al menú</a> |
                     <a href="#taulaA">Tornar a la Taula A. Estructura</a> |
                     <a href="https://www.google.com" target="_blank">Google</a> |
-                    <a href="https://www.youtube.com" target="_blank">Youtube</a>
+                    <a href="https://calendar.google.com" target="_blank">Calendari</a>
                 </p>
+
+            </td>
+        </tr>
+
+        <tr>
+            <td class="rosa">
+
+                <b>Exemple de llistes ordenades</b>
+
+                <ol class="petit">
+                    <li>Aplicacions Web</li>
+                    <li>Sistemes operatius en xarxa</li>
+                    <li>Seguretat</li>
+                    <li>Bases de dades</li>
+                </ol>
+
+            </td>
+
+            <td class="verd">
+
+                <b>Exemple de llistes desordenades</b>
+
+                <ul class="petit">
+                    <li>Aplicacions Web</li>
+                    <li>Sistemes operatius en xarxa</li>
+                    <li>Seguretat</li>
+                    <li>Bases de dades</li>
+                </ul>
 
             </td>
         </tr>
@@ -202,7 +232,7 @@
         <tr>
             <td class="groc" rowspan="2">
 
-                Inserirem un altre taula
+                Inserirem una altra taula
 
                 <p>Taula Prova</p>
 
@@ -232,32 +262,6 @@
                 </table>
 
             </td>
-
-            <td class="rosa">
-
-                <b>Exemple de llistes ordenades</b>
-
-                <ol class="petit">
-                    <li>Aplicacions Web</li>
-                    <li>Sistemes operatius en xarxa</li>
-                    <li>Seguretat</li>
-                    <li>Bases de dades</li>
-                </ol>
-
-            </td>
-
-            <td class="verd">
-
-                <b>Exemple de llistes desordenades</b>
-
-                <ul class="petit">
-                    <li>Aplicacions Web</li>
-                    <li>Sistemes operatius en xarxa</li>
-                    <li>Seguretat</li>
-                    <li>Bases de dades</li>
-                </ul>
-
-            </td>
         </tr>
 
         <tr>
@@ -266,7 +270,7 @@
                 <b>Imatge</b>
                 <br>
 
-                <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="Logotip HTML5">
+                <img src="imatge.jpg" alt="Objecte insertat">
 
             </td>
         </tr>
@@ -278,8 +282,17 @@
 
                 <p class="petit">
                     function comprovar() {
-                    if (document.form1.nom.value=="")
+                    <br>
+                    if (document.form1.nom.value == "") {
+                    <br>
                     alert("Falta el nom");
+                    <br>
+                    return false;
+                    <br>
+                    }
+                    <br>
+                    return true;
+                    <br>
                     }
                 </p>
 
@@ -289,4 +302,4 @@
     </table>
 
 </body>
-</html>º
+</html>
